@@ -70,7 +70,7 @@ CLI interface for educators and learners.
 ![](https://media.licdn.com/dms/image/v2/D4D12AQGDuun5AUWP8g/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1698263090536?e=2147483647&v=beta&t=bP6vAJ8SraYMMp-mDTKrb2kVJeIUJmc3Pi2cLbuTTD0)
 
 ## Clone the repo
-git clone https://github.com/adamwarlord/JavaProb.git
+git clone https://github.com/Warlord27/JavaProb.git
 cd JavaProb
 ## Build
 javac -d bin src/main/java/com/javaprob/*.java
