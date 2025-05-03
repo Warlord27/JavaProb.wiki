@@ -1,3 +1,4 @@
+![ChatGPT Image May 4, 2025, 01_56_39 AM](https://github.com/user-attachments/assets/13ff14eb-3fe1-495c-9517-a8c742b3769d)
 Welcome to the JavaProb wiki!
 **# JavaProb**
 
@@ -76,6 +77,8 @@ cd JavaProb
 javac -d bin src/main/java/com/javaprob/*.java
 ## Run
 java -cp bin com.javaprob.JavaProbMain
+
+
 
 
 ![](https://dac.digital/wp-content/uploads/2023/04/backend-java-1920x1200-optimized.png)
